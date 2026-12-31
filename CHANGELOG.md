@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Features
+
+- **payment-requests:** add optional `ItemCode` to `PaymentLinkItem` when creating a payment link
+- **payment-requests:** add `TaxPercentageEight` (8%)
+
 ## 2.0.2 (2026-10-30)
 
 ### Bug Fixes
