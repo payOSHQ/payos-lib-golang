@@ -33,6 +33,7 @@ const (
 	TaxPercentageNegOne TaxPercentage = -1
 	TaxPercentageZero   TaxPercentage = 0
 	TaxPercentageFive   TaxPercentage = 5
+	TaxPercentageEight  TaxPercentage = 8
 	TaxPercentageTen    TaxPercentage = 10
 )
 
@@ -43,6 +44,8 @@ type PaymentLinkItem struct {
 	Price         int            `json:"price"`
 	Unit          *string        `json:"unit,omitempty"`
 	TaxPercentage *TaxPercentage `json:"taxPercentage,omitempty"`
+	// ItemCode is the product code, at most 50 characters. Used for e-invoice integration.
+	ItemCode *string `json:"itemCode,omitempty"`
 }
 
 // InvoiceRequest represents invoice configuration for a payment
